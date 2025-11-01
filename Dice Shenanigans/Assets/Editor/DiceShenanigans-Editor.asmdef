@@ -1,7 +1,7 @@
 {
-  "name": "modulename-Editor",
+  "name": "DiceShenanigans-Editor",
   "references": [
-    "modulename"
+    "DiceShenanigans"
   ],
   "includePlatforms": [
     "Editor"

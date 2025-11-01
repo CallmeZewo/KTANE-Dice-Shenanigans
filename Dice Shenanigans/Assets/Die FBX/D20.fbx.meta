@@ -1,0 +1,191 @@
+fileFormatVersion: 2
+guid: a2f22d6813cb89a4cb080a4732691271
+ModelImporter:
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: 1.003
+    100002: 10.001
+    100004: 11.001
+    100006: 12.001
+    100008: 13
+    100010: 14
+    100012: 15
+    100014: 16
+    100016: 17
+    100018: 18
+    100020: 19
+    100022: 2.004
+    100024: 20
+    100026: 3.003
+    100028: 4.003
+    100030: 5.003
+    100032: 6.004
+    100034: 7.001
+    100036: 8.001
+    100038: 9.001
+    100040: //RootNode
+    400000: 1.003
+    400002: 10.001
+    400004: 11.001
+    400006: 12.001
+    400008: 13
+    400010: 14
+    400012: 15
+    400014: 16
+    400016: 17
+    400018: 18
+    400020: 19
+    400022: 2.004
+    400024: 20
+    400026: 3.003
+    400028: 4.003
+    400030: 5.003
+    400032: 6.004
+    400034: 7.001
+    400036: 8.001
+    400038: 9.001
+    400040: //RootNode
+    2100000: No Name
+    2300000: 1.003
+    2300002: 10.001
+    2300004: 11.001
+    2300006: 12.001
+    2300008: 13
+    2300010: 14
+    2300012: 15
+    2300014: 16
+    2300016: 17
+    2300018: 18
+    2300020: 19
+    2300022: 2.004
+    2300024: 20
+    2300026: 3.003
+    2300028: 4.003
+    2300030: 5.003
+    2300032: 6.004
+    2300034: 7.001
+    2300036: 8.001
+    2300038: 9.001
+    2300040: //RootNode
+    3300000: 1.003
+    3300002: 10.001
+    3300004: 11.001
+    3300006: 12.001
+    3300008: 13
+    3300010: 14
+    3300012: 15
+    3300014: 16
+    3300016: 17
+    3300018: 18
+    3300020: 19
+    3300022: 2.004
+    3300024: 20
+    3300026: 3.003
+    3300028: 4.003
+    3300030: 5.003
+    3300032: 6.004
+    3300034: 7.001
+    3300036: 8.001
+    3300038: 9.001
+    3300040: //RootNode
+    4300000: D20
+    4300002: 1.003
+    4300004: 10.001
+    4300006: 11.001
+    4300008: 12.001
+    4300010: 13
+    4300012: 14
+    4300014: 15
+    4300016: 16
+    4300018: 17
+    4300020: 18
+    4300022: 19
+    4300024: 2.004
+    4300026: 20
+    4300028: 3.003
+    4300030: 4.003
+    4300032: 5.003
+    4300034: 6.004
+    4300036: 7.001
+    4300038: 8.001
+    4300040: 9.001
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

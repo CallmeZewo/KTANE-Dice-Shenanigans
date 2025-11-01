@@ -113,6 +113,34 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &105331198
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 105331199}
+  m_Layer: 0
+  m_Name: Die Handler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &105331199
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 105331198}
+  m_LocalRotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0.06, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 1708052113}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
 --- !u!1001 &781243860
 Prefab:
   m_ObjectHideFlags: 0
@@ -227,6 +255,16 @@ Prefab:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 114433728160993740, guid: dc268705df62e7643bdbe00bcea11a82,
+        type: 2}
+      propertyPath: Children.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 114433728160993740, guid: dc268705df62e7643bdbe00bcea11a82,
+        type: 2}
+      propertyPath: SelectableColliders.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4799546364725194, guid: dc268705df62e7643bdbe00bcea11a82, type: 2}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -259,9 +297,61 @@ Prefab:
       propertyPath: m_RootOrder
       value: 3
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 114414133150759942, guid: dc268705df62e7643bdbe00bcea11a82,
+        type: 2}
+      propertyPath: ModuleType
+      value: DiceShenanigans
+      objectReference: {fileID: 0}
+    - target: {fileID: 114414133150759942, guid: dc268705df62e7643bdbe00bcea11a82,
+        type: 2}
+      propertyPath: ModuleDisplayName
+      value: Dice Shenanigans
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 114935346803180640, guid: dc268705df62e7643bdbe00bcea11a82, type: 2}
   m_ParentPrefab: {fileID: 100100000, guid: dc268705df62e7643bdbe00bcea11a82, type: 2}
   m_IsPrefabParent: 0
+--- !u!1 &1708052109 stripped
+GameObject:
+  m_PrefabParentObject: {fileID: 1226897576497620, guid: dc268705df62e7643bdbe00bcea11a82,
+    type: 2}
+  m_PrefabInternal: {fileID: 1708052108}
+--- !u!114 &1708052110 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114407941719544520, guid: dc268705df62e7643bdbe00bcea11a82,
+    type: 2}
+  m_PrefabInternal: {fileID: 1708052108}
+  m_Script: {fileID: -1675560866, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+--- !u!114 &1708052111 stripped
+MonoBehaviour:
+  m_PrefabParentObject: {fileID: 114668760882699224, guid: dc268705df62e7643bdbe00bcea11a82,
+    type: 2}
+  m_PrefabInternal: {fileID: 1708052108}
+  m_Script: {fileID: 2144496390, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
+--- !u!114 &1708052112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 1708052109}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b01a24c8fb046c146b8df1507d84a54c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Bomb: {fileID: 1708052111}
+  Audio: {fileID: 1708052110}
+  prefabs:
+  - {fileID: 1524103484141374, guid: e9d88eabc38b3cd41be55532b4a2e4af, type: 2}
+  - {fileID: 1343127921230650, guid: 6eac68bc6220d7441b40001515296d6b, type: 2}
+  - {fileID: 1101128192272200, guid: 603051098ab2cc54f93d0231841d3f96, type: 2}
+  - {fileID: 1203374553562642, guid: e886f4c028da22b44bb11122a062275a, type: 2}
+  - {fileID: 1194759993370016, guid: 7d50ebfc3ce92a6449aec53494acc836, type: 2}
+--- !u!4 &1708052113 stripped
+Transform:
+  m_PrefabParentObject: {fileID: 4799546364725194, guid: dc268705df62e7643bdbe00bcea11a82,
+    type: 2}
+  m_PrefabInternal: {fileID: 1708052108}
 --- !u!1 &1715685168
 GameObject:
   m_ObjectHideFlags: 0
